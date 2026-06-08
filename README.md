@@ -345,7 +345,7 @@ Aspiring SOC Analyst | Blue Team Security | Warangal, Telangana, India
 |---------|------|
 | 📧 Email | harishgoud1410@gmail.com |
 | 🐙 GitHub | [github.com/harishgoud1410-cpu](https://github.com/harishgoud1410-cpu) |
-| 🔗 LinkedIn | [Add your LinkedIn URL here] |
+| 🔗 LinkedIn | https://www.linkedin.com/in/harishgoud1410/ |
 
 ---
 

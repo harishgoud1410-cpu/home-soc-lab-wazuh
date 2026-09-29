@@ -104,17 +104,17 @@ nmap -sV -sC -A 192.168.56.108
 
 ### Evidence Screenshots
 
-**Nmap scan command initiated:**
+**Nmap scan command and initial results:**
 
-![Nmap Command](screenshots/attack1-portscan/ss03-nmap-command.png)
+![Nmap Command](<screenshots/Screenshot%20(24).png>)
 
-**Full Nmap results — all open ports and service versions:**
+**Nmap service/version scan results:**
 
-![Nmap Full Results](screenshots/attack1-portscan/ss04-nmap-full-results.png)
+![Nmap Full Results](<screenshots/Screenshot%20(25).png>)
 
 **Wazuh Security Events during scan:**
 
-![Wazuh Port Scan Detection](screenshots/attack1-portscan/ss05-wazuh-portscan-alerts.png)
+![Wazuh Port Scan Detection](<screenshots/Screenshot%20(27).png>)
 
 ---
 
@@ -149,23 +149,23 @@ hydra -l msfadmin -P /usr/share/wordlists/rockyou.txt ssh://192.168.56.108 -t 4 
 
 **Hydra brute force running — password attempts scrolling:**
 
-![Hydra Running](screenshots/attack2-ssh-bruteforce/ss08-hydra-running.png)
+![Hydra Running](<screenshots/Screenshot%20(30).png>)
 
 **Hydra final output — session written:**
 
-![Hydra Output](screenshots/attack2-ssh-bruteforce/ss09-hydra-output.png)
+![Hydra Output](<screenshots/Screenshot%20(31).png>)
 
 **Wazuh Security Events — Rule 5710 SSH alerts flooding in:**
 
-![Wazuh SSH Alerts](screenshots/attack2-ssh-bruteforce/ss10-wazuh-ssh-alerts.png)
+![Wazuh SSH Alerts](<screenshots/Screenshot%20(32).png>)
 
 **Wazuh alert detail — Rule 5710, source IP, MITRE mapping, full log:**
 
-![Wazuh Rule 5710 Detail](screenshots/attack2-ssh-bruteforce/ss11-wazuh-rule5710-detail.png)
+![Wazuh Rule 5710 Detail](<screenshots/Screenshot%20(33).png>)
 
 **Wazuh Discover tab — rule.id:5710 search showing all brute force events:**
 
-![Wazuh Discover](screenshots/attack2-ssh-bruteforce/ss12-wazuh-discover-search.png)
+![Wazuh Discover](<screenshots/Screenshot%20(34).png>)
 
 ---
 
@@ -201,19 +201,19 @@ ls -la
 
 **FTP connection — banner showing ProFTPD version:**
 
-![FTP Connection](screenshots/attack3-ftp/ss13-ftp-connection.png)
+![FTP Connection](<screenshots/Screenshot%20(35).png>)
 
-**FTP anonymous login — 230 Anonymous access granted:**
+**FTP anonymous-login evidence capture:**
 
-![FTP Anonymous Login](screenshots/attack3-ftp/ss15-ftp-anonymous-granted.png)
+![FTP Anonymous Login](<screenshots/Screenshot%20(35).png>)
 
 **Wazuh ProFTPD alerts — Rules 11201 and 11203:**
 
-![Wazuh FTP Alerts](screenshots/attack3-ftp/ss17-wazuh-ftp-alerts.png)
+![Wazuh FTP Alerts](<screenshots/Screenshot%20(36).png>)
 
 **Wazuh FTP alert detail — agent, source IP, full log:**
 
-![Wazuh FTP Detail](screenshots/attack3-ftp/ss18-wazuh-ftp-detail.png)
+![Wazuh FTP Detail](<screenshots/Screenshot%20(37).png>)
 
 ---
 
@@ -221,15 +221,15 @@ ls -la
 
 **Wazuh Agents page — Metasploitable3 showing Active:**
 
-![Wazuh Agents](screenshots/setup/ss02-wazuh-agent-active.png)
+![Wazuh Agents](<screenshots/Screenshot%20(39).png>)
 
 **Wazuh Security Events — all 3 attacks visible:**
 
-![Wazuh Overview](screenshots/wazuh-dashboard/ss19-wazuh-overview.png)
+![Wazuh Overview](<screenshots/Screenshot%20(38).png>)
 
 **Final Agents page — confirming lab was live throughout:**
 
-![Wazuh Final](screenshots/wazuh-dashboard/ss20-wazuh-agents-final.png)
+![Wazuh Final](<screenshots/Screenshot%20(40).png>)
 
 ---
 
@@ -263,7 +263,7 @@ ls -la
 
 ## 📄 Full Incident Report
 
-> ➡️ [**Download Full SOC Incident Report PDF**](docs/SOC_Incident_Report_HomeLab.pdf)
+> ➡️ [**Download Full SOC Incident Report PDF**](<docs/SECURITY INCIDENT REPORT (1).pdf>)
 
 The complete report includes:
 - Executive summary with key findings table
@@ -287,14 +287,12 @@ home-soc-lab-wazuh/
 │   └── IR-003-ftp-anonymous-login.md       ← FTP login incident report
 │
 ├── screenshots/
-│   ├── setup/                              ← VMs and Wazuh agent screenshots
-│   ├── attack1-portscan/                   ← Nmap scan evidence
-│   ├── attack2-ssh-bruteforce/             ← Hydra + Wazuh Rule 5710 evidence
-│   ├── attack3-ftp/                        ← FTP login + ProFTPD alert evidence
-│   └── wazuh-dashboard/                    ← Wazuh overview screenshots
+│   ├── Screenshot (22).png … Screenshot (40).png ← Evidence captures
+│   └── README.md                              ← Screenshot inventory
 │
 └── docs/
-    └── SOC_Incident_Report_HomeLab.pdf     ← Full professional report
+    ├── SECURITY INCIDENT REPORT (1).pdf    ← Full professional report
+    └── README.md                              ← Documentation notes
 ```
 
 ---
@@ -331,7 +329,7 @@ home-soc-lab-wazuh/
 
 ## 🔗 Related Projects
 
-> 📌 [**Splunk SIEM Threat Detection Lab**](https://github.com/harishgoud1410-cpu/splunk-siem-lab)
+> 📌 [**Splunk SIEM Threat Detection Lab**](https://github.com/harishgoud1410-cpu/splunk-siem-threat-detection-lab)
 > — Splunk Enterprise + Sysmon + Windows Event Logs | 4 detection use cases | SPL queries
 
 ---

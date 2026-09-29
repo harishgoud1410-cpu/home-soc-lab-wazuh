@@ -1,5 +1,5 @@
 # docs/
 
-Place your completed SOC Incident Report PDF here.
+This directory contains the completed SOC incident report.
 
-Filename: SOC_Incident_Report_HomeLab.pdf
+Filename: `SECURITY INCIDENT REPORT (1).pdf`
